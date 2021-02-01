@@ -21,4 +21,4 @@ animationTime - the animation time, (Has a default of 30) (int)<br/>
 Returns debug info as a string, to be used later as a print command<br/>
 Code Examples:<br/>
 `SGA_Text_Parser.disposeLetters()`<br/>
-`print(SGA_Text_Parser.disposeLetters(true, 120))`
+`pewpew.print(SGA_Text_Parser.disposeLetters(true, 120))`
